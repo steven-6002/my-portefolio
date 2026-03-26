@@ -1,0 +1,13 @@
+.{
+    margin: opx;
+    padding: 0px;
+}
+nav{
+    text-decoration: none;
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+   background-color: blueviolet;
+    list-style:none ;
+}
