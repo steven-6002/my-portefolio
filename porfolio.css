@@ -12,7 +12,7 @@ a{
     text-shadow: 9px,9px 10px;
      
 }
-a:hover{
+.a:hover{
     transition: 0.5s;
     font-weight: bolder;
     font-size: larger;
@@ -37,5 +37,5 @@ nav{
 
 }
 #home{
-    padding-left: 40px;
+    margin-left: 40px;
 }
