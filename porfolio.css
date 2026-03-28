@@ -4,10 +4,9 @@
 }
 body{
  font-family: Arial, Helvetica, sans-serif;
-background-color: rgb(31, 19, 3);
 animation: apparition 2.5s ease-out;
-}
-@keyframes apparition { 
+background-color: rgba(0,0,0,0.8)}
+@keyframes apparition {  
     from{
         opacity: 0;
         transform: translateY(30px);
@@ -31,6 +30,7 @@ a{
     font-weight: bolder;
     font-size: larger;
     background-color: gold;
+    border-radius:12px ;
 }
 nav{
     display: flex;
@@ -61,20 +61,25 @@ nav{
     list-style: none;
     gap: 50px;
 
-
 }
+
 #home{
-    margin-left: 40px;
+    margin-left:40px ;
 }
 .text{
     color: white;
-    margin-top: 125px;
-    margin-left: 100px;
+    margin-top: 150px;
+    margin-left: 50px ;
+    z-index: 0px;
+}
+.logo{
+    margin-right: 20px;
 }
 #name{
     font-size: 50px;
     font-family: Arial, Helvetica, sans-serif;
     animation: apparition 2.5s ease-out;
+    
 }
 @keyframes apparition { 
     from{
@@ -88,15 +93,22 @@ nav{
     
 }
 
-.bouton{
-    margin-top: 40px;
+p{
+    margin-top: 40px ;
     font-size: 10px;
     border: 1px white solid;
     padding: 15px;
     margin-right: 87%;
     border-radius: 60px;
 }
-.bouton:hover{
+p:hover{
     background-color: gold;
     transition: 0.5s;
+}
+.image{
+    position:top right ;
+    float: right;
+}
+.section{
+    
 }
