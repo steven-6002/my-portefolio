@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: black;
+}
+.head{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+    color: white;
+    
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+img{
+    border: 2px solid white; width: 80%;
+}
+.one{
+    margin-left: 20px;
+    margin-right: 0px;
+}
+.four{
+    margin-right: 20px;
+}
+h4{
+    color: white;
+    align-items: center;
+}

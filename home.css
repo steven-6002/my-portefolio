@@ -1,67 +1,114 @@
 *{
-    padding: 0px;
     margin: 0px;
+    padding: 0px;
 }
 body{
-    background-color: blanchedalmond;
-}
-.section{
-    margin-top: 80px;
-    margin-left: 80px;
-    margin-right: 50%;
+ font-family: Arial, Helvetica, sans-serif;
+animation: apparition 2.5s ease-out;
+background-color: rgba(0,0,0,0.8)}
+@keyframes apparition {  
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
 
-}
-h1{
-    font-size: 60px;
-    margin-bottom: 40px;
-}
-h1:hover{
-    color: rgb(27, 43, 136);
-    transition: 1s;
-    font-size: 70px;
-    text-decoration: overline;
-
-}
-#p{
-    font-family: Arial, Helvetica, sans-serif;
-letter-spacing: 2px;
-word-spacing: 5px;
-text-shadow: 1px ;
-}
-#p:hover{
-    color: green ;
-    transition: 1s;
-    font-size: 20px;
-}
-#bouton{
-    text-decoration: none;
-    margin-top: 40px;
-margin-right: 30px;
-color:white;
-background-color: black;
-margin-right: 80%;
-padding: 5px;
-border-radius: 12px;
 }
 a{
     text-decoration: none;
-color: white;
+    color: white;
+    text-shadow: 9px,9px 10px;
+    font-weight: bolder;
+     
+}
+.a:hover{
+    transition: 0.5s;
+    font-weight: bolder;
+    font-size: larger;
+    background-color: gold;
+    border-radius:12px ;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    color: white;
+    border: 1px solid whitesmoke;
+    animation: apparition 2.5s ease-out;
+}
+@keyframes apparition { 
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+
+}
+.nav{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 50px;
 
 }
 
-#bouton:hover{
-    background-color: aqua;
-    transition: 1s;
-    padding: 20px;
-
+#home{
+    margin-left:40px ;
 }
-img{
+.text{
+    color: white;
+    margin-top: 150px;
+    margin-left: 50px ;
+    z-index: 0px;
+}
+.logo{
+    margin-right: 20px;
+}
+#name{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    animation: apparition 2.5s ease-out;
+    
+}
+@keyframes apparition { 
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 2;
+        transform: translateY(0);
+    }
+    
+}
+
+p{
+    margin-top: 40px ;
+    font-size: 10px;
+    border: 1px white solid;
+    padding: 15px;
+    margin-right: 87%;
+    border-radius: 60px;
+}
+p:hover{
+    background-color: gold;
+    transition: 0.5s;
+}
+.image{
+    position:top right ;
     float: right;
-    position: top right;
-    border: 10px white solid;
-    border-radius: 100px;
 }
-img:hover{
-    background-color: aliceblue;
-    transition: 1s;
+.section{
+    
 }
