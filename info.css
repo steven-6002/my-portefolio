@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial,sans-serif;
+}
+.header{
+background-color: white;
+display: flex;
+justify-content: space-between;
+flex-direction: row;
+align-items: center;
+width: 100%;
+top: 0px;
+color: white;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    color:white;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+}.bouton{
+    padding-right: 50px;
+    color: rgb(199, 174, 174);
+}
+.portfolio{
+    margin-top: 50px;
+    margin-left: 50px;
+}
+#salut{
+    color: red;
+    margin: 20px;
+    font-size: 20px;
+}
+.text{
+    font-size: 30px;
+    font-weight:bolder ;
+    color: white;
+}
+em{
+    font-size: 25px;
+}
+.p{
+    margin-top: 25px;
+    font-size: 20px;
+}
+.button{
+    margin-top: 30px;
+}
+
+/*overlay pour l'effect*/
+.overlay{
+    
+}
+.img{
+    position: top right;
+    width: 300px;
+    float: right;
+    margin-right: 100px;
+    border-radius: 100px;
+    border: 2px solid white;
+}
+.portfolio{
+    
+
+}
+body{
+    background-color: black;
+    }
